@@ -1,0 +1,9 @@
+{
+  "$schema": "../schema.json",
+  "name": "mysql",
+  "description": "Start create a mysql database",
+  "defaultDir": "mysql",
+  "url": "https://github.com/lonewolfyx-template/starter",
+  "tar": "https://codeload.github.com/lonewolfyx-template/starter/tar.gz/refs/heads/main",
+  "repo": "lonewolfyx-template/starter"
+}
