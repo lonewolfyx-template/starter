@@ -1,6 +1,6 @@
 {
   "$schema": "../schema.json",
-  "name": "starter cli",
+  "name": "Starter Cli",
   "description": "Starter template for Node.js CLI",
   "defaultDir": "starter-cli",
   "url": "https://github.com/lonewolfyx-template/starter-cli",

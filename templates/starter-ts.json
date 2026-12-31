@@ -1,6 +1,6 @@
 {
   "$schema": "../schema.json",
-  "name": "starter ts",
+  "name": "Starter Ts",
   "description": "Starter template for TypeScript library",
   "defaultDir": "starter-ts",
   "url": "https://github.com/lonewolfyx-template/starter-ts",
