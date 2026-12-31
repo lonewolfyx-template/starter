@@ -1,0 +1,9 @@
+{
+  "$schema": "../schema.json",
+  "name": "Spring Boot",
+  "description": "Start create a java spring boot project",
+  "defaultDir": "spring-boot",
+  "url": "https://github.com/lonewolfyx-template/java-templates",
+  "tar": "https://codeload.github.com/lonewolfyx-template/java-templates/tar.gz/refs/heads/main",
+  "repo": "lonewolfyx-template/java-templates"
+}
